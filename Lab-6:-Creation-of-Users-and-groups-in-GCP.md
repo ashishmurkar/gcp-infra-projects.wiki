@@ -1,5 +1,4 @@
-
-_**# How to add user in GCP**_
+## Steps to create USER in GCP
 
 **Steps**
 
