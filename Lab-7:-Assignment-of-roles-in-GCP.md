@@ -1,4 +1,4 @@
-**_# Assigning the roles to the group in GCP_**
+## Assigning the roles to the group in GCP
 
 **Steps**
 1. Click the burger menu
@@ -25,7 +25,7 @@
 
 12. Role will be assigned
 
-_**## Refer the screenshots for better clarity**_
+## Refer the screenshots for better clarity
 
 <img width="695" height="907" alt="image" src="https://github.com/user-attachments/assets/9a3a24f0-a4a7-4e1c-8686-ce4843ac56f4" />
 
