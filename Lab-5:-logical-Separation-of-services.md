@@ -1,4 +1,4 @@
-_**# Steps to Create a FOLDER under your Organization**_
+**# Steps to Create a FOLDER under your Organization**
 
 1. Click the burger menu
 
@@ -26,8 +26,7 @@ _**# Steps to Create a FOLDER under your Organization**_
 
 <img width="1906" height="825" alt="image" src="https://github.com/user-attachments/assets/d5c92e6a-0b33-49af-b3f9-a6d7168a83bd" />
 
-_**# Steps to Create a PROJECT under your Folder**_
-
+**# Steps to Create a PROJECT under your Folder**
 1. Click the burger menu
 
 2. Go to IAM
@@ -43,7 +42,7 @@ _**# Steps to Create a PROJECT under your Folder**_
 7. Click on the create and your project will be created
  
 
-**_## Refer Screen shots for better understanding_**
+**## Refer Screen shots for better understanding**
 
 <img width="1906" height="825" alt="image" src="https://github.com/user-attachments/assets/f045bda2-fd49-4d56-a518-87082ba3eb30" />
 
