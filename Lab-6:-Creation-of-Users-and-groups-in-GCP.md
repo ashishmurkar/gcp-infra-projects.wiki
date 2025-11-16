@@ -26,7 +26,7 @@
 
 Your user is now created inside your organization.
 
-**_## Refer Screen shots for better understanding_**
+## Refer Screen shots for better understanding
 
 <img width="1905" height="1018" alt="image" src="https://github.com/user-attachments/assets/940bfd8b-ecf7-4854-b47e-a7daad74cef0" />
 
@@ -34,7 +34,7 @@ Your user is now created inside your organization.
 
 <img width="1090" height="827" alt="image" src="https://github.com/user-attachments/assets/5de8b72c-a8b0-44f6-ac0b-6d99ccf50475" />
 
-_**# How to create group and add user in that group in GCP**_
+## How to create group and add user in that group in GCP
 
 1. Sign in to Admin console: https://admin.google.com (Super Admin account).
 
@@ -56,7 +56,7 @@ _**# How to create group and add user in that group in GCP**_
 
 (Optional) Open the new group → Add members → enter member emails → Add.
 
-**_## Refer Screen shots for better understanding_**
+### Refer Screen shots for better understanding
 
 <img width="1912" height="892" alt="image" src="https://github.com/user-attachments/assets/d9672ce5-e7fa-4c4e-a4b4-71a92476ce2c" />
 
