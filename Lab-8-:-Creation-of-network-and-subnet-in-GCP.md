@@ -1,0 +1,81 @@
+# Steps to create VPC (Virtual private cloud) and subnet in GCP
+
+> Click Burger menu
+
+> Go to VPC network
+
+>  Click on Create VPC
+
+> Give name as Hub_vpc
+
+> Keep MTU default
+
+> Select Subnet creation mode as custom
+
+> Click on new subnet
+
+> Give name hub_pub_subnet
+
+> Select region
+
+> Select IP stack type (single stack)
+
+> Give IP range
+
+> Keep private google access on 
+
+> Keep flow logs on
+
+> Keep hybrid subnet off
+
+> click on done
+
+> Again click add Subnet
+
+> Give name: hub_pvt_subnet
+
+> Select region
+
+> Give IP range
+
+> Keep private google access on 
+
+> Keep flow logs on
+
+> Keep hybrid subnet off
+
+> Click on done
+
+> Select all firewall rules
+
+> Select routing mode global
+
+> Keep best path selection mode default
+
+> Click on create
+
+> Your VPC will be created
+
+## Refer Screenshots for better understanding
+
+<img width="714" height="920" alt="image" src="https://github.com/user-attachments/assets/8e86b0c7-b509-41a7-88fd-2bd6b1f82237" />
+
+<img width="1537" height="835" alt="image" src="https://github.com/user-attachments/assets/e87a71ea-f1dd-4bde-a9a8-36c1eb18ceb4" />
+
+<img width="912" height="907" alt="image" src="https://github.com/user-attachments/assets/31163d13-44cd-4b7d-81ca-d30381ee2479" />
+
+<img width="825" height="920" alt="image" src="https://github.com/user-attachments/assets/d1d42681-bd23-4dab-b80e-9d0de83313c4" />
+
+<img width="880" height="707" alt="image" src="https://github.com/user-attachments/assets/c78d7e87-09e1-47ab-952b-245e9a7eb555" />
+
+<img width="570" height="782" alt="image" src="https://github.com/user-attachments/assets/86206090-6718-4332-89e1-b47683bdc2fd" />
+
+<img width="888" height="747" alt="image" src="https://github.com/user-attachments/assets/a327a802-5674-4332-9e17-ab9150522e0c" />
+
+<img width="1440" height="875" alt="image" src="https://github.com/user-attachments/assets/4dab9061-79a8-48c1-858e-3262527493ba" />
+
+<img width="802" height="905" alt="image" src="https://github.com/user-attachments/assets/0215013b-13ef-4909-a54f-f8deb8ee2c2d" />
+
+<img width="1665" height="928" alt="image" src="https://github.com/user-attachments/assets/02e286ad-a083-4745-8f37-bd1e48555d29" />
+
+ 
