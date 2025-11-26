@@ -75,3 +75,24 @@ Lower value = higher priority
 1️⃣2️⃣ Click “Create”
 
 Firewall rule is created and automatically applied.
+
+## GCP firewall rule creation flow diagram
+
+<img width="432" height="643" alt="image" src="https://github.com/user-attachments/assets/058bd8a7-064e-435d-a3a7-e54861b39914" />
+
+## Screenshots
+
+<img width="615" height="918" alt="image" src="https://github.com/user-attachments/assets/39477b2d-5e30-4e75-84ee-b67c99f66a58" />
+
+<img width="1907" height="922" alt="image" src="https://github.com/user-attachments/assets/1f571053-fe2d-4bb7-aa1e-cdb46794cb3c" />
+
+<img width="1921" height="882" alt="image" src="https://github.com/user-attachments/assets/28f71018-f308-475b-aae5-d0ea4991f01f" />
+
+<img width="1907" height="927" alt="image" src="https://github.com/user-attachments/assets/c974abe0-ceae-45ad-9329-bae25715fa96" />
+
+<img width="782" height="872" alt="image" src="https://github.com/user-attachments/assets/e913e8eb-4809-48d8-b9db-92413c96626f" />
+
+<img width="749" height="622" alt="image" src="https://github.com/user-attachments/assets/e0fd2527-7abc-4226-bc04-a576119bc9a9" />
+
+<img width="1521" height="802" alt="image" src="https://github.com/user-attachments/assets/b0ea63d2-8f8a-4df3-baef-65f51a96d762" />
+
