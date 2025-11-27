@@ -78,4 +78,29 @@
 
 <img width="1665" height="928" alt="image" src="https://github.com/user-attachments/assets/02e286ad-a083-4745-8f37-bd1e48555d29" />
 
- 
+ ## How to enable billing account in gcp projects
+
+> Login to your console
+
+> Click on the Burger menu
+
+> Go to the billing section
+
+> Ensure your billing is on the organisation level
+
+> go to project section 
+
+> check whether your projects billing is link with "my billing account"
+
+> If not link your project billing account by clicking the three dots on the right side and choose the option change billing
+
+> In this way you can link your account with My billing account
+
+### Refer screenshots
+
+<img width="407" height="921" alt="image" src="https://github.com/user-attachments/assets/1af00293-1f88-4dd5-9117-193efc8c0d9c" />
+
+<img width="1536" height="887" alt="image" src="https://github.com/user-attachments/assets/ad01398b-9395-4e2b-b410-80ae8cc8c1e1" />
+
+<img width="1531" height="912" alt="image" src="https://github.com/user-attachments/assets/313563c3-4639-4bdf-9ba0-2eedb048c51b" />
+
