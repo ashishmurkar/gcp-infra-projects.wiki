@@ -104,3 +104,33 @@
 
 <img width="1531" height="912" alt="image" src="https://github.com/user-attachments/assets/313563c3-4639-4bdf-9ba0-2eedb048c51b" />
 
+## How to enable compute engine api in gcp
+
+> Open GCP Console
+
+> Click on the burger menu
+
+> Go to the APIs and services
+
+> Click on the enabled APIs and services
+
+> Select the project level
+
+> Go to the Library
+
+> Search for compute engine API 
+
+> Enable the compute engine API if not enabled
+
+### Refer the screenshots
+
+<img width="675" height="921" alt="image" src="https://github.com/user-attachments/assets/c6db5597-bc0e-42a7-945d-9a471e57ab8c" />
+
+<img width="1920" height="980" alt="image" src="https://github.com/user-attachments/assets/974c9c92-f61f-4516-9016-34823e244fa0" />
+
+<img width="1546" height="976" alt="image" src="https://github.com/user-attachments/assets/ad80e307-5282-4c0f-ac73-2a93ee7381cd" />
+
+<img width="1532" height="956" alt="image" src="https://github.com/user-attachments/assets/265595a1-f13d-43ac-b18a-b2dcc4835b9c" />
+
+<img width="1532" height="956" alt="image" src="https://github.com/user-attachments/assets/72984a27-9904-4a3c-9c10-320dc741cdda" />
+ 
