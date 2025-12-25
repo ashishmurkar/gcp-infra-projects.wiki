@@ -83,3 +83,20 @@ Secure production networks
 GKE multi-tenant clusters
 
 ## Screenshots
+
+<img width="1941" height="762" alt="image" src="https://github.com/user-attachments/assets/41c77c8b-d032-42aa-b863-dd6b6d528556" />
+
+<img width="1572" height="615" alt="image" src="https://github.com/user-attachments/assets/b5411ae8-51d5-4691-b964-e6f278fb7207" />
+
+<img width="678" height="931" alt="image" src="https://github.com/user-attachments/assets/1c241257-9913-497d-9795-4e0dda1d2e08" />
+
+<img width="1311" height="697" alt="image" src="https://github.com/user-attachments/assets/7da52a20-9d9f-4f07-9436-ad6980fcac13" />
+
+<img width="801" height="888" alt="image" src="https://github.com/user-attachments/assets/b860a248-2334-40ed-8cf6-03d0f3a6441e" />
+
+<img width="1902" height="888" alt="image" src="https://github.com/user-attachments/assets/a435340d-fc40-4157-8945-53f02b3d85f5" />
+
+<img width="1912" height="890" alt="image" src="https://github.com/user-attachments/assets/9e1529ac-f9d1-4ee3-9b58-34ae2a3a5dcb" />
+
+<img width="1917" height="908" alt="image" src="https://github.com/user-attachments/assets/197ee195-a556-4a8a-8ae9-ea771e61e39d" />
+
