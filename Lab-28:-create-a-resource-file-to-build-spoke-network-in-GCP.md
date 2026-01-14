@@ -86,3 +86,5 @@ resource "google_compute_subnetwork" "app_sub" {
 <img width="1745" height="973" alt="image" src="https://github.com/user-attachments/assets/1ad28b05-7fd2-4265-9ced-b8093c169477" />
 
 <img width="1277" height="433" alt="image" src="https://github.com/user-attachments/assets/29cd8275-c605-456e-ac2a-79de7c2ce6d7" />
+
+
