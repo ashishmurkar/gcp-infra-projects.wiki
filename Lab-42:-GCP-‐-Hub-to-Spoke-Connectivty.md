@@ -47,7 +47,7 @@
 
 <img width="1847" height="803" alt="image" src="https://github.com/user-attachments/assets/9d992eb5-d05e-4ac5-9729-a4e04dd0b78a" />
 
-## connectivity test
+## connectivity test (hub-flip and hub-skill)
 
 <img width="1158" height="766" alt="image" src="https://github.com/user-attachments/assets/81fc9dda-f3ed-4d92-bf61-77160208c55d" />
 
@@ -57,4 +57,9 @@
 
 <img width="1717" height="648" alt="image" src="https://github.com/user-attachments/assets/aa201ca0-3d41-4580-aece-1f851ff8e6dc" />
 
+<img width="1877" height="656" alt="image" src="https://github.com/user-attachments/assets/2ec0250c-9f39-4768-b8e1-e0771872eda0" />
+
+<img width="1890" height="780" alt="image" src="https://github.com/user-attachments/assets/14995a2a-d4d0-4446-bb38-aa5cd3a1e35d" />
+
+<img width="1690" height="656" alt="image" src="https://github.com/user-attachments/assets/9bc6ff89-cb37-4ef1-8d5b-f3d88193c5c9" />
 
