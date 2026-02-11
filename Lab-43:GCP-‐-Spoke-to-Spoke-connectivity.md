@@ -24,3 +24,34 @@
 
 <img width="976" height="900" alt="image" src="https://github.com/user-attachments/assets/3a125cb5-4d7d-4b7c-bbcf-ded5a7a882f2" />
 
+## above steps need to ignored in gcp spoke to spoke network setup, steps to setup spoke to spoke connectivity are given below:
+
+**create vpc networks in hub compartment for hub and both the spoke**
+
+<img width="1910" height="873" alt="image" src="https://github.com/user-attachments/assets/20e0ba7a-b40c-4f1a-9e9f-da652f040f90" />
+
+**attach the VPC's to the hub computestorage and spoke projects throgh shared vpc**
+
+<img width="1736" height="924" alt="image" src="https://github.com/user-attachments/assets/b6aa53bf-6e96-47f1-bd1f-f7a3c7c477e1" />
+
+**create NVA IN hub computeandstorage project using 4 nic and attach the subnets of hub and spokes**
+
+<img width="1212" height="829" alt="image" src="https://github.com/user-attachments/assets/8f1db672-9869-4b27-826f-387c6739ad6f" />
+
+<img width="1913" height="790" alt="image" src="https://github.com/user-attachments/assets/33e85a00-ea43-4dc1-bb4b-3f3d0022a3ce" />
+
+<img width="1918" height="842" alt="image" src="https://github.com/user-attachments/assets/c9cddc5d-4d80-49fa-a73c-cadfc4c39c6d" />
+
+**route creation for spoke to spoke connectivity**
+
+<img width="1210" height="830" alt="image" src="https://github.com/user-attachments/assets/8722dbc6-1da6-4583-ac8f-4628642d69fb" />
+
+<img width="1918" height="843" alt="image" src="https://github.com/user-attachments/assets/cf584eee-7144-43d1-8269-f82cc00517c6" />
+
+**firewall creation**
+
+<img width="1742" height="782" alt="image" src="https://github.com/user-attachments/assets/39020542-f1b5-4c1c-a72f-4e24994393cb" />
+
+**connectivity test**
+<img width="1386" height="455" alt="image" src="https://github.com/user-attachments/assets/406dc553-a3bb-41ce-9b96-85c03503bbb9" />
+
